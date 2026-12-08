@@ -1,20 +1,125 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tidyware</title>
-<style>body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#172b4d}h1{font-size:1.7em}a{color:#0c66e4}footer{margin-top:48px;font-size:.9em;color:#626f86}</style>
-</head><body>
-<h1>Tidyware</h1>
-<p>Small, focused apps for Jira Cloud administrators.</p>
-<h2>Unused Config Cleanup for Jira</h2>
-<p>Stay under Jira's 700-field limit and safely clean up unused fields, statuses, groups and projects. Free, and runs entirely on Atlassian.</p>
-<ul>
-<li>Field limits: every field scheme counted against Jira's 700-fields-per-project limit, with warnings at 75% and 90%.</li>
-<li>Custom fields: unused, orphan and duplicate fields, including fields used only in saved filters or boards.</li>
-<li>Bulk move to Jira's trash, restorable for 60 days.</li>
-<li>Statuses, groups and projects audits, with CSV export.</li>
-</ul>
-<p><a href="https://developer.atlassian.com/console/install/4659d679-ed11-4269-91b2-8981482f7b03?signature=AYABeLUO7O1vXj1bNJcDGbkRt%2BoAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBAt6vEAcyevjBL6tNeIdw3AAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDEzf93%2FQqvosXfpIBwIBEIA7dD0P5CZWscUxG2La2Y1z7cxGTBFtbd4QvPFad%2FdfB%2FkQ4OvCTcSxFjFLbTCOVqgjI5XnGyRc2n%2BP8%2BQAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgHHULqS9qA8s6i2%2BvvXKtBLAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMnpas9ggyOcDSceT5AgEQgDu76VSN5XlNT%2FjFbudg84GqHBt7tSuHiTcUzO2U2ZrYjesOJc5c%2B%2BkxTsCrXDwjOVBm2iB843zLq%2BHe9QAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAW9mpRMVghlstrvlSROf5a4AAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAy0Yxrug7lNwMwKgEsCARCAO1D%2BmLCscTIgAEADebJ5NRqTG72vO%2BcOt5tmOjzS2Bn1KuG11RCXPdtXhDi%2FC0GRHXfPu8ISWeJ0qIXdAgAAAAAMAAAQAAAAAAAAAAAAAAAAAOH9tky52VF4MwKMvTFbpw%2F%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADJ3QDYe%2BnEf5DWd1562yp7%2FBe4kCkLOG%2FRE48knh4411Fk9M%2FRrsj%2F1JA4kdkJWw%2FDDlxPlbRSJeQj7xfVMf%2Buh4Sg%3D&amp;product=jira" style="display:inline-block;background:#0c66e4;color:#fff;padding:10px 18px;border-radius:4px;text-decoration:none;font-weight:600">Install on Jira Cloud (free)</a></p>
-<p>Only Jira administrators can install and use the app. It stores no data and nothing leaves Atlassian.</p>
-<p>Support: <a href="mailto:tidyware@proton.me">tidyware@proton.me</a></p>
-<footer>Tidyware · <a href="mailto:tidyware@proton.me">tidyware@proton.me</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">End user terms</a></footer>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unused Config Cleanup for Jira – Tidyware</title>
+<meta name="description" content="Stay under Jira's 700-field limit and safely clean up unused custom fields, statuses, groups and projects in Jira Cloud. Free, runs entirely on Atlassian.">
+<style>
+:root{--ink:#172b4d;--muted:#5e6c84;--line:#e4e7ec;--blue:#0c66e4;--blue-d:#0055cc;--bg:#f7f8fa;--red:#c9372c;--orange:#e06c00;--green:#22a06b}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:var(--blue)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.logo{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,#0c66e4,#22a06b);display:grid;place-items:center}
+nav a{color:var(--muted);text-decoration:none;margin-left:24px;font-size:15px}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--blue);color:#fff;font-weight:600;padding:12px 22px;border-radius:6px;text-decoration:none;transition:background .15s}
+.btn:hover{background:var(--blue-d)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{background:var(--bg)}
+.hero{background:radial-gradient(1200px 400px at 50% -100px,#e9f2ff,transparent),#fff;padding:72px 0 40px;text-align:center}
+.pill{display:inline-block;font-size:13px;font-weight:600;color:var(--blue);background:#e9f2ff;padding:4px 12px;border-radius:999px;margin-bottom:18px}
+h1{font-size:46px;line-height:1.15;margin:0 auto 18px;max-width:820px;letter-spacing:-.02em}
+.lead{font-size:19px;color:var(--muted);max-width:680px;margin:0 auto 30px}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+.shot{margin:48px auto 0;max-width:1040px;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(9,30,66,.15)}
+.shot .bar{height:34px;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;padding:0 14px}
+.shot .bar i{width:11px;height:11px;border-radius:50%;background:#dfe1e6;display:block}
+.shot img{display:block;width:100%;height:auto}
+section{padding:72px 0}
+.alt{background:var(--bg)}
+h2{font-size:32px;margin:0 0 10px;text-align:center;letter-spacing:-.01em}
+.sub{color:var(--muted);text-align:center;max-width:640px;margin:0 auto 44px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px}
+.card h3{margin:14px 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.ico{width:40px;height:40px;border-radius:9px;display:grid;place-items:center}
+.feature{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:center;margin-bottom:64px}
+.feature:nth-child(even){grid-template-columns:1.4fr 1fr}
+.feature:nth-child(even) .txt{order:2}
+.feature h3{font-size:24px;margin:0 0 10px}
+.feature p{color:var(--muted);margin:0 0 12px}
+.feature ul{margin:0;padding-left:20px;color:var(--muted)}
+.feature .img{border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 12px 32px rgba(9,30,66,.10)}
+.feature .img img{display:block;width:100%}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.step{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;margin-bottom:12px}
+.step h3{margin:0 0 6px;font-size:17px}.step p{margin:0;color:var(--muted);font-size:15px}
+.final{text-align:center;background:linear-gradient(135deg,#0c66e4,#1d7afc);color:#fff;border-radius:14px;padding:56px 24px}
+.final h2{color:#fff}.final p{color:#dbe8ff;margin:0 0 26px}
+.final .btn{background:#fff;color:var(--blue)}.final .btn:hover{background:#e9f2ff}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:var(--muted);margin-left:18px}
+@media (max-width:820px){h1{font-size:34px}.feature,.feature:nth-child(even){grid-template-columns:1fr}.feature:nth-child(even) .txt{order:0}nav a:not(.btn){display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#"><span class="logo"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span>Tidyware</a>
+  <nav><a href="#features">Features</a><a href="#how">How it works</a><a href="#trust">Security</a><a class="btn" style="padding:8px 16px;margin-left:24px" href="https://developer.atlassian.com/console/install/4659d679-ed11-4269-91b2-8981482f7b03?signature=AYABeLUO7O1vXj1bNJcDGbkRt%2BoAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBAt6vEAcyevjBL6tNeIdw3AAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDEzf93%2FQqvosXfpIBwIBEIA7dD0P5CZWscUxG2La2Y1z7cxGTBFtbd4QvPFad%2FdfB%2FkQ4OvCTcSxFjFLbTCOVqgjI5XnGyRc2n%2BP8%2BQAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgHHULqS9qA8s6i2%2BvvXKtBLAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMnpas9ggyOcDSceT5AgEQgDu76VSN5XlNT%2FjFbudg84GqHBt7tSuHiTcUzO2U2ZrYjesOJc5c%2B%2BkxTsCrXDwjOVBm2iB843zLq%2BHe9QAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAW9mpRMVghlstrvlSROf5a4AAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAy0Yxrug7lNwMwKgEsCARCAO1D%2BmLCscTIgAEADebJ5NRqTG72vO%2BcOt5tmOjzS2Bn1KuG11RCXPdtXhDi%2FC0GRHXfPu8ISWeJ0qIXdAgAAAAAMAAAQAAAAAAAAAAAAAAAAAOH9tky52VF4MwKMvTFbpw%2F%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADJ3QDYe%2BnEf5DWd1562yp7%2FBe4kCkLOG%2FRE48knh4411Fk9M%2FRrsj%2F1JA4kdkJWw%2FDDlxPlbRSJeQj7xfVMf%2Buh4Sg%3D&amp;product=jira">Install free</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <span class="pill">Free app for Jira Cloud admins</span>
+  <h1>Clean up Jira Cloud before the 700&#8209;field limit blocks you</h1>
+  <p class="lead">Unused Config Cleanup finds the custom fields, statuses, groups and projects nobody uses, shows the evidence, and lets you clean them up safely.</p>
+  <div class="ctas"><a class="btn" href="https://developer.atlassian.com/console/install/4659d679-ed11-4269-91b2-8981482f7b03?signature=AYABeLUO7O1vXj1bNJcDGbkRt%2BoAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBAt6vEAcyevjBL6tNeIdw3AAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDEzf93%2FQqvosXfpIBwIBEIA7dD0P5CZWscUxG2La2Y1z7cxGTBFtbd4QvPFad%2FdfB%2FkQ4OvCTcSxFjFLbTCOVqgjI5XnGyRc2n%2BP8%2BQAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgHHULqS9qA8s6i2%2BvvXKtBLAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMnpas9ggyOcDSceT5AgEQgDu76VSN5XlNT%2FjFbudg84GqHBt7tSuHiTcUzO2U2ZrYjesOJc5c%2B%2BkxTsCrXDwjOVBm2iB843zLq%2BHe9QAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAW9mpRMVghlstrvlSROf5a4AAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAy0Yxrug7lNwMwKgEsCARCAO1D%2BmLCscTIgAEADebJ5NRqTG72vO%2BcOt5tmOjzS2Bn1KuG11RCXPdtXhDi%2FC0GRHXfPu8ISWeJ0qIXdAgAAAAAMAAAQAAAAAAAAAAAAAAAAAOH9tky52VF4MwKMvTFbpw%2F%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADJ3QDYe%2BnEf5DWd1562yp7%2FBe4kCkLOG%2FRE48knh4411Fk9M%2FRrsj%2F1JA4kdkJWw%2FDDlxPlbRSJeQj7xfVMf%2Buh4Sg%3D&amp;product=jira">Install on Jira Cloud</a><a class="btn ghost" href="#features">See what it does</a></div>
+  <p class="note">Free · No data leaves Atlassian · Admins only</p>
+  <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="field-limits.png" alt="Field limits tab: each field scheme counted against Jira's 700-field limit"></div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>Everything a Jira admin needs to tidy up</h2>
+  <p class="sub">Five audits on one admin page, each with a clear verdict: unused, to review, or in use.</p>
+  <div class="grid">
+    <div class="card"><div class="ico" style="background:#ffeceb"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9372c" stroke-width="2" stroke-linecap="round"><path d="M12 3v10M12 17v.5"/><circle cx="12" cy="12" r="10"/></svg></div><h3>700-field limit</h3><p>Every field scheme counted against Jira's limit, with warnings at 75% and 90%.</p></div>
+    <div class="card"><div class="ico" style="background:#fff3e0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e06c00" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg></div><h3>Custom fields</h3><p>Unused, orphan and duplicate fields, checked against screens, projects and saved filters.</p></div>
+    <div class="card"><div class="ico" style="background:#dcfff1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22a06b" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2 1-4 3-4s3 2 3 4"/></svg></div><h3>Groups</h3><p>Where each group is used: product access, permission schemes, roles, notifications, filters and dashboards.</p></div>
+    <div class="card"><div class="ico" style="background:#e9f2ff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0c66e4" stroke-width="2" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h10"/></svg></div><h3>Statuses &amp; projects</h3><p>Statuses no active workflow uses, and projects that are empty or inactive for a year.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="features"><div class="wrap">
+  <div class="feature"><div class="txt"><h3>Know how close you are to the limit</h3><p>Since March 2026, Jira blocks new fields once a project reaches 700. See every field scheme, the projects it affects, and which ones need attention.</p><ul><li>Warnings at 75% and 90%</li><li>Schemes no project uses</li><li>No Premium plan needed</li></ul></div><div class="img"><img src="field-limits.png" alt="Field limits"></div></div>
+  <div class="feature"><div class="txt"><h3>Bulk cleanup you can undo</h3><p>Select unused fields, or all of them at once, and move them to Jira's trash with one confirmation. Everything stays restorable for 60 days.</p><ul><li>Fields used in filters or boards are never marked unused</li><li>Near-duplicate names grouped together</li><li>CSV export on every tab</li></ul></div><div class="img"><img src="custom-fields.png" alt="Custom fields with bulk selection"></div></div>
+  <div class="feature"><div class="txt"><h3>Statuses, groups and projects too</h3><p>See which workflows use each status, where every group is referenced, and which projects have gone quiet, before you delete anything.</p><ul><li>Items managed by Jira or Atlassian are never touched</li><li>Every action is re-checked just before it runs</li></ul></div><div class="img"><img src="statuses.png" alt="Statuses audit"></div></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>Up and running in two minutes</h2>
+  <p class="sub">Nothing to configure.</p>
+  <div class="steps">
+    <div class="step"><h3>Install</h3><p>Click the install button and choose your Jira Cloud site. You need to be a Jira admin.</p></div>
+    <div class="step"><h3>Open the audit</h3><p>Go to Jira settings, then Apps, then Unused Config Cleanup. The scan starts on its own.</p></div>
+    <div class="step"><h3>Clean up safely</h3><p>Review the red and orange items, export them to CSV, and move what you don't need to the trash.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="trust"><div class="wrap">
+  <h2>Built to be safe</h2>
+  <p class="sub">The app runs entirely on Atlassian Forge and only reads what an admin can already see.</p>
+  <div class="grid">
+    <div class="card"><h3>No data stored</h3><p>Nothing is saved, copied or logged. Results are computed when you open the page.</p></div>
+    <div class="card"><h3>Nothing leaves Atlassian</h3><p>No outside servers. The app only calls the Jira API of your own site.</p></div>
+    <div class="card"><h3>Admins only</h3><p>Every request runs with the permissions of the admin using the app.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="final"><h2>Tidy up your Jira today</h2><p>Free for every site size. Install in one click.</p><a class="btn" href="https://developer.atlassian.com/console/install/4659d679-ed11-4269-91b2-8981482f7b03?signature=AYABeLUO7O1vXj1bNJcDGbkRt%2BoAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBAt6vEAcyevjBL6tNeIdw3AAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDEzf93%2FQqvosXfpIBwIBEIA7dD0P5CZWscUxG2La2Y1z7cxGTBFtbd4QvPFad%2FdfB%2FkQ4OvCTcSxFjFLbTCOVqgjI5XnGyRc2n%2BP8%2BQAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgHHULqS9qA8s6i2%2BvvXKtBLAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMnpas9ggyOcDSceT5AgEQgDu76VSN5XlNT%2FjFbudg84GqHBt7tSuHiTcUzO2U2ZrYjesOJc5c%2B%2BkxTsCrXDwjOVBm2iB843zLq%2BHe9QAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAW9mpRMVghlstrvlSROf5a4AAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAy0Yxrug7lNwMwKgEsCARCAO1D%2BmLCscTIgAEADebJ5NRqTG72vO%2BcOt5tmOjzS2Bn1KuG11RCXPdtXhDi%2FC0GRHXfPu8ISWeJ0qIXdAgAAAAAMAAAQAAAAAAAAAAAAAAAAAOH9tky52VF4MwKMvTFbpw%2F%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADJ3QDYe%2BnEf5DWd1562yp7%2FBe4kCkLOG%2FRE48knh4411Fk9M%2FRrsj%2F1JA4kdkJWw%2FDDlxPlbRSJeQj7xfVMf%2Buh4Sg%3D&amp;product=jira">Install on Jira Cloud</a></div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 Tidyware · <a style="margin:0" href="mailto:tidyware@proton.me">tidyware@proton.me</a></span>
+  <span><a href="privacy.html">Privacy policy</a><a href="terms.html">End user terms</a></span>
+</div></footer>
+</body>
+</html>
