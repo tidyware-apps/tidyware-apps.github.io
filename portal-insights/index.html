@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal Insights for Jira Service Management – Documentation</title>
+<meta name="description" content="Show customers who is handling their request, live SLA timers, linked requests and the fields you choose, right on the Jira Service Management customer portal.">
+<style>body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;max-width:820px;margin:40px auto;padding:0 20px;line-height:1.65;color:#172b4d}h1{font-size:1.9em;margin-bottom:.2em}h2{margin-top:2em;font-size:1.3em}a{color:#0c66e4}.muted{color:#626f86}.brand{display:flex;align-items:center;gap:12px}.brand img{width:48px;height:48px;border-radius:10px}code{background:#f1f2f4;padding:1px 5px;border-radius:4px}li{margin:.25em 0}footer{margin-top:56px;padding-top:16px;border-top:1px solid #e4e7ec;font-size:.9em;color:#626f86}</style></head><body>
+<div class="brand"><img src="logo-144.png" alt="Portal Insights logo"><div><h1>Portal Insights</h1><div class="muted">for Jira Service Management · by Tidyware</div></div></div>
+
+<p>Portal Insights shows your customers what they keep asking your agents about, directly on their request in the customer portal: who is handling it, how much time is left, the fields you choose and related requests. Everything is read-only for customers and runs entirely on Atlassian.</p>
+
+<h2>Getting started</h2>
+<ol>
+<li>Install Portal Insights from the Atlassian Marketplace.</li>
+<li>Open <strong>Settings (⚙) → Apps → Portal Insights</strong>. You need to be a Jira administrator.</li>
+<li>Choose what customers see. The live preview on the right shows the result in each customer language.</li>
+<li>Click <strong>Save</strong>. Customers see the details under the Activity section of their requests.</li>
+</ol>
+
+<h2>What customers can see</h2>
+<ul>
+<li><strong>Who is handling the request</strong>: the name of the assigned agent, or "Not assigned yet".</li>
+<li><strong>Fields</strong>: up to 20 fields of your choice, in the order you set. Empty fields are hidden. You can rename each field and translate its name.</li>
+<li><strong>SLA timers</strong>: time left, a progress bar, the target and the due date. Working-hours SLAs are shown in hours, like in Jira. You can hide SLAs that are already missed.</li>
+<li><strong>Linked requests</strong>: the summary and a simple progress (to do, in progress, done) of linked requests. Internal status names are never shown.</li>
+</ul>
+
+<h2>Settings per project</h2>
+<p>By default, every service project uses the same settings. To show different details on one portal, choose the project in <strong>Settings for</strong> and click <strong>Customize for this project</strong>. Click <strong>Use default settings again</strong> to go back to the default settings.</p>
+
+<h2>Languages</h2>
+<p>The card is shown in the customer's language: English, French, German or Spanish (English otherwise). Field names can be translated in the <strong>Content</strong> tab with <strong>Translate</strong>. The default Jira SLA names are translated automatically.</p>
+
+<h2>Privacy and safety for customers</h2>
+<ul>
+<li>Customers only see what you choose, read-only.</li>
+<li>By default, linked requests are limited to the same service project and to requests the customer created or takes part in, so customers never see other customers' requests.</li>
+<li>If anything cannot be read, the card shows nothing instead of an error.</li>
+</ul>
+
+<h2>Troubleshooting</h2>
+<p>Open the <strong>Troubleshooting</strong> tab, enter a request key (for example <code>HELP-12</code>) and click <strong>Check</strong>. It shows whether the request, its SLAs and its links can be read, and which settings apply to it.</p>
+<ul>
+<li><strong>The card does not appear</strong>: make sure something is selected in the settings, that the app has an active license, and reload the request page.</li>
+<li><strong>No SLA</strong>: check that SLA timers are turned on, and that the request has SLAs in Jira. Missed SLAs are hidden if that option is on.</li>
+<li><strong>A linked request is missing</strong>: by default, only requests from the same project that the customer created or takes part in are shown.</li>
+</ul>
+
+<h2>Pricing</h2>
+<p>Free for up to 10 users, then billed per user by Atlassian.</p>
+
+<h2>Support</h2>
+<p>Email <a href="mailto:contact@tidyware.fr">contact@tidyware.fr</a>. We answer in English or French, usually within two business days.</p>
+<footer>Tidyware · <a href="mailto:contact@tidyware.fr">contact@tidyware.fr</a> · <a href="index.html">Documentation</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">End user terms</a></footer>
+</body></html>
